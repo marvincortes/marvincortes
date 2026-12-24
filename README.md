@@ -1,5 +1,5 @@
 - 👋 Hi, I'm marvincortes, a Computer Science graduate from South Philippine Adventist College, Class of 2015.
-- 😘 Recent works/project: Django-Based Farm Records System 
+- 😘 Recent works/project: Serverless Javascripts income/expense tracker, Dota 2 Statistics & Analytics
 - ✨ Site portfolio:  https://portfolio.marvincortes.xyz/
   
 <!---
